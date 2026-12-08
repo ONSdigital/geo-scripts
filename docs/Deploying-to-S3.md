@@ -70,7 +70,7 @@ aws s3 cp output/postcodes "$BUCKET/postcode-lookup/v2" --recursive \
 ### GeoJSON search tiles
 
 ```bash
-aws s3 cp output/search "$BUCKET/area-lookup/v2" --recursive \
+aws s3 cp output/search "$BUCKET/area-lookup/v3" --recursive \
   --exclude "*" --include "*.json" \
   --content-type "application/json" --content-encoding "gzip" --cache-control "$CACHE"
 ```
@@ -99,7 +99,7 @@ Existing tilesets were uploaded with `Content-Type: text/pbf`. Map libraries suc
 Request a file with gzip accepted, and check the headers and the first bytes:
 
 ```bash
-URL=https://cdn.ons.gov.uk/maptiles/ap-geos/v4/E07/E07000148.json
+URL=https://cdn.ons.gov.uk/maptiles/ap-geos/v5/E07/E07000148.json
 curl -sI -H "Accept-Encoding: gzip" "$URL" | grep -iE "content-(type|encoding)"
 curl -s -H "Accept-Encoding: gzip" "$URL" | xxd -l2 -p  # 1f8b if Content-Encoding is gzip
 ```

@@ -6,7 +6,7 @@ The URL pattern for these files is:
 
 For example, this URL returns the tile covering the [web map tile](https://en.wikipedia.org/wiki/Tiled_web_map) XYZ coordinates `{x: 2033, y: 1373, z: 12}`:
 
-[https://cdn.ons.gov.uk/maptiles/area-lookup/v1/2033/1373.json](https://cdn.ons.gov.uk/maptiles/area-lookup/v1/2033/1373.json)
+[https://cdn.ons.gov.uk/maptiles/area-lookup/v3/2033/1373.json](https://cdn.ons.gov.uk/maptiles/area-lookup/v3/2033/1373.json)
 
 _Note: These files are only generated for zoom level 12, so the zoom level is not included in the URL._
 

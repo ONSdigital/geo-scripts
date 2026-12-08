@@ -6,7 +6,7 @@ The URL pattern for these files is:
 
 For example, this URL returns the first ten postcodes starting "PO":
 
-[https://cdn.ons.gov.uk/maptiles/postcode-lookup/v1/PO.json](https://cdn.ons.gov.uk/maptiles/postcode-lookup/v1/PO.json)
+[https://cdn.ons.gov.uk/maptiles/postcode-lookup/v2/PO.json](https://cdn.ons.gov.uk/maptiles/postcode-lookup/v2/PO.json)
 
 ## About these files
 
